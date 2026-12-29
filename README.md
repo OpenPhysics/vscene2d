@@ -168,8 +168,8 @@ scrubbable HTML block.
 | `Scene(center=, range=)` | same, at construction |
 | `scene.mouse.pos` | cursor in world coordinates (live mode) |
 | `scene.mouse.pressed` / `.clicked` | button held; `clicked` is true once per click (reading it clears it) |
-| `scene.player(fps=)` / `scene.save_html(path)` | export |
-| `scene.clear()` | delete objects, reset the clock (keeps the camera) |
+| `scene.player(fps=, title=)` / `scene.save_html(path, fps=, title=)` | export; `title` defaults to the scene's title |
+| `scene.clear()` | delete objects, discard recorded frames, empty graph traces, reset the clock (keeps the camera) |
 
 `Scene` also takes `width=640`, `height=480`, `title=`, `background=`, `grid=True`,
 `autoscale=` (defaults to off once you give a `range`), and `max_frames=2000`.
